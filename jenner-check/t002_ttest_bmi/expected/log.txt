@@ -1,0 +1,53 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.sasdata
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote work.sasdata (30 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT _statef defined (2 ranges).
+NOTE: DATA BRFSS
+
+
+NOTE: Read 30 rows from work.sasdata.
+NOTE: Wrote BRFSS (30 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TTEST data=BRFSS
+
+NOTE: ODS OUTPUT: TTESTS -> ttest
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset stats has 2 observations and 8 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA stats
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: Read 2 rows from stats.
+NOTE: Read 1 rows from ttest.
+NOTE: Wrote stats (2 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=factors_continuous_bystate data=stats
+
+NOTE: BASE data set does not exist. Creating /tmp/work/r_ec4be06c60a44def877f25ac88d7ec46/work/6be85506-375a-4295-87d6-4127573b6f90/factors_continuous_bystate.avro with 2 observations from DATA= dataset.
+NOTE: 2 observations added to /tmp/work/r_ec4be06c60a44def877f25ac88d7ec46/work/6be85506-375a-4295-87d6-4127573b6f90/factors_continuous_bystate.avro.
+NOTE: PROC REPORT data=factors_continuous_bystate
+
+NOTE: PROC REPORT output 1 observations with 8 variables.
+
+NOTE: Read 2 rows from factors_continuous_bystate.
+NOTE: Wrote (console) (1 rows, 8 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

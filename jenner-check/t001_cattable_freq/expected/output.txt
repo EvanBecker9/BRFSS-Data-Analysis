@@ -1,0 +1,19 @@
+                                      Count and Percentage of factors among state
+
+                                                        4                   40                  
+                                                   Count   Percent     Count   Percent   P-value
+                        Sex of Res        Male         8        53         7        47    0.7150
+                                        Female         7        47         8        53          
+                        Age (years  18-29 year         2        14         2        13    0.9462
+                                    50-69 year         5        36         5        33          
+                                    70 years a         2        14         3        20          
+                                    30-49 year         5        36         5        33          
+                        Annual Inc  Less than          5        36         4        29    0.9140
+                                    $50,000 an         7        50         6        43          
+                                    $25,000 to         2        14         4        29          
+                        Race/Ethni  White and          7        50        10        67    0.8214
+                                    Black and          2        14         2        13          
+                                    Other and          4        29         2        13          
+                                      Hispanic         1         7         1         7          
+                        Binge Drin          No         5        36        10        67    0.1489
+                                           Yes         9        64         5        33
