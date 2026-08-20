@@ -1,0 +1,30 @@
+                         The TTEST Procedure                          
+                            Variable:  BMI                            
+
+_STATE             N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+4                 14   28.0214    3.4894    0.9326   22.0000   34.0000
+40                15   29.2667    3.1728    0.8192   24.0000   35.0000
+Diff (1-2)             -1.2452                                        
+
+_STATE      Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+4                 26.0067   28.0214        30.0361            2.5296    3.4894            5.6215
+40                27.5096   29.2667        31.0237            2.3229    3.1728            5.0038
+Diff (1-2)        -3.7835   -1.2452         1.2931            2.6320    3.3290            4.5312
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            27     -1.01    0.3231
+Satterthwaite  Unequal        26.3     -1.00    0.3249
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.21    0.7265
+
+                                                4                                                 40                                         
+                                                                                                                                      P-value
+Factor                     Median       P25       P75      Mean       STD    Median       P25       P75      Mean       STD          (t-test)
+Body Mass Index (kg/m2)     27.65     25.00     30.50     28.02      3.49     29.00     26.50     31.50     29.27      3.17            0.3249

@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-08-20T14:58:03.261383Z",
+  "_captured_run_id": "r_ea3a05ff577b4342a26a130f534b3e8a",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: FORMAT sexvarf defined (3 ranges).",
+    "NOTE: PROC APPEND base=factors_bystate data=freqs",
+    "NOTE: PROC REPORT output 15 observations with 6 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.",
+      "67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.",
+      "75% of the cells have expected counts less than 5. Chi-Square may not be a valid test."
+    ]
+  }
+}

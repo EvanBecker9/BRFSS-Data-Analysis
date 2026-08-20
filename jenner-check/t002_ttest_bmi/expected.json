@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-20T14:58:03.261843Z",
+  "_captured_run_id": "r_ec4be06c60a44def877f25ac88d7ec46",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC TTEST data=BRFSS",
+    "NOTE: ODS OUTPUT: TTESTS -> ttest",
+    "NOTE: PROC REPORT output 1 observations with 8 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

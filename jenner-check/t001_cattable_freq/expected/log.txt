@@ -1,0 +1,190 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.sasdata
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote work.sasdata (30 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT sexvarf defined (3 ranges).
+NOTE: FORMAT _RACEGR4f defined (5 ranges).
+NOTE: FORMAT _rfbing6f defined (3 ranges).
+NOTE: FORMAT INCOME3f defined (4 ranges).
+NOTE: FORMAT _ageg5yrf defined (5 ranges).
+NOTE: FORMAT _statef defined (2 ranges).
+NOTE: DATA BRFSS
+
+
+NOTE: Read 30 rows from work.sasdata.
+NOTE: Wrote BRFSS (30 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset freqs has 4 observations and 6 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA freqs
+
+
+NOTE: Read 4 rows from freqs.
+NOTE: Wrote freqs (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=freqs
+
+NOTE: Read 4 rows from freqs.
+NOTE: Wrote freqs (4 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA freqs
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: Read 4 rows from freqs.
+NOTE: Read 1 rows from chis.
+NOTE: Wrote freqs (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=factors_bystate data=freqs
+
+NOTE: BASE data set does not exist. Creating /tmp/work/r_ea3a05ff577b4342a26a130f534b3e8a/work/75fe01a9-e18a-44aa-b5e6-afe6776f9202/factors_bystate.avro with 4 observations from DATA= dataset.
+NOTE: 4 observations added to /tmp/work/r_ea3a05ff577b4342a26a130f534b3e8a/work/75fe01a9-e18a-44aa-b5e6-afe6776f9202/factors_bystate.avro.
+NOTE: PROC FREQ
+NOTE: Output dataset freqs has 26 observations and 6 variables.
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+NOTE: PROC FREQ statement used.
+NOTE: DATA freqs
+
+
+NOTE: Read 26 rows from freqs.
+NOTE: Wrote freqs (26 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=freqs
+
+NOTE: Read 26 rows from freqs.
+NOTE: Wrote freqs (26 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA freqs
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: Read 26 rows from freqs.
+NOTE: Read 1 rows from chis.
+NOTE: Wrote freqs (26 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=factors_bystate data=freqs
+
+NOTE: Appended 26 rows.
+NOTE: PROC FREQ
+NOTE: Output dataset freqs has 22 observations and 6 variables.
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+NOTE: PROC FREQ statement used.
+NOTE: DATA freqs
+
+
+NOTE: Read 22 rows from freqs.
+NOTE: Wrote freqs (22 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=freqs
+
+NOTE: Read 22 rows from freqs.
+NOTE: Wrote freqs (22 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA freqs
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: Read 22 rows from freqs.
+NOTE: Read 1 rows from chis.
+NOTE: Wrote freqs (22 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=factors_bystate data=freqs
+
+NOTE: Appended 22 rows.
+NOTE: PROC FREQ
+NOTE: Output dataset freqs has 10 observations and 6 variables.
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+NOTE: PROC FREQ statement used.
+NOTE: DATA freqs
+
+
+NOTE: Read 10 rows from freqs.
+NOTE: Wrote freqs (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=freqs
+
+NOTE: Read 10 rows from freqs.
+NOTE: Wrote freqs (10 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA freqs
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: Read 10 rows from freqs.
+NOTE: Read 1 rows from chis.
+NOTE: Wrote freqs (10 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=factors_bystate data=freqs
+
+NOTE: Appended 10 rows.
+NOTE: PROC FREQ
+NOTE: Output dataset freqs has 4 observations and 6 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA freqs
+
+
+NOTE: Read 4 rows from freqs.
+NOTE: Wrote freqs (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=freqs
+
+NOTE: Read 4 rows from freqs.
+NOTE: Wrote freqs (4 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA freqs
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: Read 4 rows from freqs.
+NOTE: Read 1 rows from chis.
+NOTE: Wrote freqs (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=factors_bystate data=freqs
+
+NOTE: Appended 4 rows.
+NOTE: PROC SORT data=factors_bystate
+
+NOTE: Read 66 rows from factors_bystate.
+NOTE: Wrote factors_bystate (66 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Count and Percentage of factors among state.
+NOTE: PROC REPORT data=factors_bystate
+
+NOTE: PROC REPORT output 15 observations with 6 variables.
+
+NOTE: Read 66 rows from factors_bystate.
+NOTE: Wrote (console) (15 rows, 6 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

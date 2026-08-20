@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sgplot_asthma",
+  "source_file": "Evan Becker - BRFSS Code.sas",
+  "source_blob_sha": "12528291bbbc542be7bbd754c75dbcbbb210a731",
+  "source_commit": "f087d0acb512e3d5e29608bee2a3d768296da57c",
+  "notes": "Author's Figure-1 bar-chart block (PROC FREQ + PROC SGPLOT) comparing asthma prevalence by state, against inline mock BRFSS-coded rows in place of the author's local proj.sasdata libname."
+}
